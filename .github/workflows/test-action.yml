@@ -1,8 +1,6 @@
 name: My First Workflow
 
-on: 
-  push:
-    branches: test
+on: push
 
 jobs:
   hello:
