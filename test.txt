@@ -7,3 +7,4 @@ Update test.txt in master
 abc
 add new
 update
+update from local
